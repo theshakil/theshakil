@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shakil
+# 👋 HELLO, I'M SHAKIL
 
 ## 🚀 AI Android Engineer in Progress | Full-Stack Developer | Machine Learning Engineer
 

@@ -1,130 +1,70 @@
 # 👋 HELLO, I'M SHAKIL
 
-## 🚀 AI Android Engineer in Progress | Full-Stack Developer | Machine Learning Engineer
+## 🚀 Android Engineer | Blockchain Developer | Full-Stack Engineer
 
-I'm building my career toward becoming a **Senior AI Android Engineer** — combining Android engineering, artificial intelligence, machine learning, backend engineering, and modern web technologies.
+I'm building my career toward becoming a **Senior Android & Blockchain Engineer**, combining native Android development, blockchain engineering, decentralized applications, backend systems, and modern web technologies.
 
-My goal is to understand systems from the ground up: from writing the first line of HTML to designing and deploying production-grade AI applications that run both on-device and in the cloud.
+My goal is to understand systems from the ground up — from developing high-performance Android applications to engineering secure smart contracts, decentralized protocols, and scalable Web3 applications.
 
 ---
 
 ## 🧠 About Me
 
-- 📱 **Android Engineering:** Building modern Android apps with Kotlin, Jetpack Compose, Coroutines, and Room.
-- 🤖 **AI & Machine Learning:** Training and deploying models with PyTorch, TensorFlow, NumPy, and Pandas.
-- ⚛️ **Web Development:** Building responsive full-stack apps with Next.js, TypeScript, and Tailwind CSS.
-- ⚙️ **Backend Engineering:** Developing REST APIs and services with Java, Spring Boot, Python, and PostgreSQL.
-- ☁️ **AI Systems Thinking:** Designing hybrid on-device/cloud AI architectures for real production use cases.
+- 📱 **Android Engineering:** Building modern Android applications using Kotlin, Jetpack Compose, Coroutines, Room, and modern Android architecture.
+- ⛓️ **Blockchain Development:** Exploring blockchain architecture, Ethereum, Solidity, smart contracts, and decentralized ecosystems.
+- 🌐 **Web3 Development:** Building decentralized applications (dApps), integrating crypto wallets, interacting with blockchain networks, and connecting smart contracts to frontend applications.
+- ⚛️ **Web Development:** Developing responsive applications using React, Next.js, TypeScript, and Tailwind CSS.
+- ⚙️ **Backend Engineering:** Building REST APIs, blockchain-connected services, and scalable backend systems using Java, Spring Boot, Python, and PostgreSQL.
+- 🔐 **Security & Systems:** Exploring cryptography, authentication, transaction security, distributed systems, and secure application architecture.
 
 ---
 
-## 🧰 Tech Stack
+# 🧰 TECH STACK
 
-### 💻 Programming Languages
+## 💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ---
 
-### 🌐 Web Development
+## 📱 Android Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-
----
-
-### 📱 Android Development
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Room](https://img.shields.io/badge/Room_DB-4285F4?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Room](https://img.shields.io/badge/Room_Database-4285F4?style=for-the-badge&logo=android&logoColor=white)
 ![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge&logo=square&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Material Design](https://img.shields.io/badge/Material_Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
+
+**Core Areas:**
+- Native Android Development
+- Kotlin Programming
+- Jetpack Compose UI
+- MVVM Architecture
+- Clean Architecture
+- Dependency Injection
+- REST API Integration
+- Local Data Persistence
+- Firebase Integration
+- Android Application Security
 
 ---
 
-### 🤖 Artificial Intelligence & Machine Learning
+## ⛓️ Blockchain & Web3 Development
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
----
-
-### ⚙️ Backend Engineering
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=postman&logoColor=white)
-![Python](https://img.shields.io/badge/Python_APIs-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
----
-
-### 🗄️ Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
----
-
-### 🛠️ DevOps & Engineering Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
----
-
-## 💻 Engineering Principles
-
-Learn → Understand → Build → Break → Debug → Optimize → Test → Deploy → Document
-
----
-
-## 🌍 Availability
-
-- 🌍 Open to Remote Opportunities Worldwide
-- 🇰🇪 Available for Local Opportunities in Kenya
-- 🤝 Open to Freelance & Contract Work
-
----
-
-## 📫 Connect With Me
-
-- 📧 Email: shakilochieng@gmail.com
-- 💼 LinkedIn: [shakil-developsanddesign](https://www.linkedin.com/in/0xshakil/)
-- 💻 GitHub: [0xshakilKE](https://github.com/theshakil)
-
----
-
-> "Build. Break. Learn. Ship. Repeat."
-
-<!--
-**shvkil/shvkil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethers&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
+![MetaMask](https://img
